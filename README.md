@@ -49,7 +49,7 @@ Todas as telas identificam o CPTEC/INPE como fonte dos dados.
 
 | Previsão (São José dos Campos) | Previsão (São Paulo) | Gráfico | Sem internet |
 | :---: | :---: | :---: | :---: |
-| <img src="assets/media/prints/previsao.jpg" width="180"> | <img src="assets/media/prints/previsao_sao_paulo.jpg" width="180"> | <img src="assets/media/prints/grafico.jpg" width="180"> | <img src="assets/media/prints/offline.jpg" width="180"> |
+| <img src="assets/media/prints/previsao.jpg" width="180"> | <img src="assets/media/prints/previsao2.jpg" width="180"> | <img src="assets/media/prints/grafico.jpg" width="180"> | <img src="assets/media/prints/offline.jpg" width="180"> |
 
 </details>
 
